@@ -1,5 +1,12 @@
 # ESLint config for typescript changelog
 
+## 5.7.2
+
+### Patch Changes
+
+- 2f2b643: Update eslint-plugin-import-x to 4.19.0
+- a91a934: Update eslint-import-resolver-typescript to 4.4.6
+
 ## 5.7.1
 
 ### Patch Changes
