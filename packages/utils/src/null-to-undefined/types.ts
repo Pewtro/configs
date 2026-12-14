@@ -1,3 +1,4 @@
+/* eslint-disable unicorn/no-null */
 export type NullToUndefined<T> = T extends null ? undefined : T;
 
 /**
