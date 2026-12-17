@@ -1,5 +1,15 @@
 # ESLint config for typescript changelog
 
+## 5.8.0
+
+### Minor Changes
+
+- 2e03071: Update eslint-plugin-unicorn to 81.0.2. You might see new errors from their unicorn/no-null rule with this update. Please turn it off if it's too noisy.
+
+### Patch Changes
+
+- ef116c8: Update eslint-plugin-import-x to 4.20.1
+
 ## 5.7.2
 
 ### Patch Changes
